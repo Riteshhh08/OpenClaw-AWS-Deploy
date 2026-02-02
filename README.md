@@ -240,6 +240,6 @@ This repo was originally created for my personal AI assistant setup at ritesh.ai
 
 ---
 
-*Built with 🦞 by the community. Extended and deployed on AWS by **Ritesh Vishwakarma** 🚀  
+*Built with 🦞 by the community. Extended and deployed on AWS by **Ritesh Vishwakarma**  
 GitHub: https://github.com/Riteshhh08*
 
